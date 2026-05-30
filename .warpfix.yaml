@@ -1,0 +1,22 @@
+# .warpfix.yaml for Golden Shamela MCP Server
+review:
+  profile: assertive
+  auto_review: true
+  path_instructions:
+    - glob: "src/**/*.js"
+      instruction: "Verify Model Context Protocol (MCP) tool declarations and schema safety"
+  ignore_paths:
+    - "node_modules/**"
+
+repair:
+  auto_fix: true
+  min_confidence: 60
+
+analysis:
+  dead_code: true
+  security_scan: true
+  predictive_ci: true
+  static_tool_autofix: true
+
+chat:
+  enabled: true
